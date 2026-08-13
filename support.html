@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Technical Support — AcadiAente</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --sand: #f6efe4; --paper: #fffaf2; --ink: #243039;
+    --sea: #2f6f7e; --coral: #c9654a; --line: #e2d5c2; --muted: #5d6b74;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: var(--ink); font-family: "Source Sans 3", sans-serif; line-height: 1.65;
+    background:
+      radial-gradient(circle at 0% 0%, #e7d7bc 0%, transparent 40%),
+      radial-gradient(circle at 100% 0%, #d7e4e1 0%, transparent 35%),
+      var(--sand);
+  }
+  .page { max-width: 760px; margin: 0 auto; padding: 48px 22px 88px; }
+  .stamp {
+    display: inline-block; border: 2px solid var(--sea); color: var(--sea);
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    padding: 6px 10px; border-radius: 4px; font-weight: 700; transform: rotate(-1.5deg);
+  }
+  h1 {
+    font-family: Literata, Georgia, serif; font-size: clamp(2.5rem, 7vw, 3.6rem);
+    line-height: 1.05; margin: 18px 0 12px;
+  }
+  .lead { color: var(--muted); max-width: 54ch; margin-bottom: 28px; }
+  .passport {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 30px;
+  }
+  @media (max-width: 640px) { .passport { grid-template-columns: 1fr; } }
+  .field {
+    background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 14px;
+  }
+  .field span {
+    display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--sea); font-weight: 700; margin-bottom: 4px;
+  }
+  .qa { display: grid; gap: 14px; }
+  .qa article {
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 18px; padding: 18px 20px;
+  }
+  .qa h2 {
+    font-family: Literata, Georgia, serif; font-size: 1.2rem; margin: 0 0 8px;
+  }
+  .tag {
+    display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--coral); margin-bottom: 6px;
+  }
+  .qa p { margin: 0; color: #33424b; }
+  .two { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 14px; margin-top: 24px; }
+  @media (max-width: 720px) { .two { grid-template-columns: 1fr; } }
+  .panel {
+    background: #fff; border: 1px dashed var(--line); border-radius: 18px; padding: 18px;
+  }
+  .panel h2 { font-family: Literata, Georgia, serif; margin: 0 0 10px; font-size: 1.2rem; }
+  ul { margin: 0; padding-left: 18px; color: #33424b; }
+  li { margin: 0 0 6px; }
+  .send {
+    background: linear-gradient(145deg, #2a5560, #1f3f48); color: #f4f7f8;
+    border-radius: 18px; padding: 22px;
+  }
+  .send a {
+    display: inline-block; margin-top: 12px; background: var(--coral); color: #fff;
+    text-decoration: none; padding: 10px 16px; border-radius: 999px; font-weight: 700;
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <div class="stamp">Voyage Support</div>
+    <h1>Technical Support</h1>
+    <p class="lead">Thank you for sailing with AcadiAente. If a trip envelope, Spend Radar, or Harbor backup misbehaves, we are here to help.</p>
+
+    <div class="passport">
+      <div class="field"><span>Hours</span><strong>Mon–Fri 09:00–18:00</strong></div>
+      <div class="field"><span>Reply window</span><strong>1–3 business days</strong></div>
+      <div class="field"><span>Product</span><strong>AcadiAente</strong></div>
+    </div>
+
+    <div class="qa">
+      <article>
+        <div class="tag">Launch</div>
+        <h2>The app will not open</h2>
+        <p>Force-quit and reopen AcadiAente. Restart the iPhone if it still freezes, and confirm storage space is healthy.</p>
+      </article>
+      <article>
+        <div class="tag">Budget</div>
+        <h2>Remaining envelope looks incorrect</h2>
+        <p>Check trip envelope totals and spend tags, then reopen Spend Radar. Archived trips are excluded from active voyage views.</p>
+      </article>
+      <article>
+        <div class="tag">Cargo</div>
+        <h2>Backup or export is incomplete</h2>
+        <p>Stay on Harbor → Cargo until the file finishes writing. Store exports somewhere you control.</p>
+      </article>
+      <article>
+        <div class="tag">Account</div>
+        <h2>Do I need to sign in?</h2>
+        <p>No. AcadiAente is local-first. Trip data stays on this device unless you export or share it yourself.</p>
+      </article>
+      <article>
+        <div class="tag">Remove</div>
+        <h2>How do I uninstall?</h2>
+        <p>Touch and hold the AcadiAente icon, choose Remove App, then follow the system prompts.</p>
+      </article>
+    </div>
+
+    <div class="two">
+      <section class="panel">
+        <h2>Include in your report</h2>
+        <ul>
+          <li>Device model and iOS version</li>
+          <li>App version number</li>
+          <li>When it happened and steps to reproduce</li>
+          <li>Screenshots or a short recording</li>
+          <li>Any error message text</li>
+        </ul>
+      </section>
+      <section class="send">
+        <h2>Contact Harbor</h2>
+        <p>Email us or use <b>Harbor → Feedback</b> inside the app.</p>
+        <p><b>Email:</b> mason.reed.travel@gmail.com</p>
+        <a href="mailto:mason.reed.travel@gmail.com">Send Email</a>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
